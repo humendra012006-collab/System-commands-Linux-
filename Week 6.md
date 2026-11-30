@@ -133,9 +133,9 @@ esac # opposite of case -> esac
 - **Key Rules:**
     - `case` starts the block; `esac` ends it.
     - Patterns end with `)` and commands end with `;;`.
+    - Use `|` to match several values in one PATTERN :
     - `*` acts as the default case.
     - Bash stops after the first matching pattern (no fall‑through).
-    - Use `|` to match several values in one clause/PATTERN :
     - Patterns support globbing (`*`, `?`, `[abc]`) for flexible matching.
 
 ### if-elif-else condition
